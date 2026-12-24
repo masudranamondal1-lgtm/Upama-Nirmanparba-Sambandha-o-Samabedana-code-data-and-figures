@@ -1,0 +1,263 @@
+para,act,who,form,verb
+12,I,Sujan (scribe),আমি,বলছে
+13,I,Sujan (scribe),আমি,বললাম
+29,I,river,নদী,থামল
+32,I,Sujata,সুজাতা,বলল
+43,I,Sujata,সুজাতা,বলল
+63,I,Medha,মেধা,বলল
+69,I,Sujan (scribe),আমি,বললাম
+70,I,Medha,মেধা,বলল
+78,I,Medha,মেধা,বলল
+83,I,Sujan (scribe),আমি,বললাম
+86,I,Sujan (scribe),আমি,বললাম
+93,I,Sujata,সুজাতা,বলল
+118,I,Sujan (scribe),আমি,বললাম
+121,I,Sujan (scribe),আমি,লিখলাম
+133,II,Gautam,গৌতম,বলল
+134,II,Gautam,গৌতম,বলল
+134,II,Sujata,সুজাতা,ভাবল
+175,II,Gautam,গৌতম,বলল
+176,II,Gautam,গৌতম,বলল
+177,II,Gautam,গৌতম,বলল
+178,II,Sujata,সুজাতা,বলল
+179,II,Sujata,সুজাতা,বলল
+180,II,Sujata,সুজাতা,বলল
+186,II,Sujata,সুজাতা,বলল
+190,II,Sujata,সুজাতা,বলল
+192,II,Sujata,সুজাতা,বলল
+197,II,Sujata,সুজাতা,বলল
+201,II,Sujata,সুজাতা,বলল
+207,II,Gautam,গৌতম,বলে উঠল
+209,II,Sujan (scribe),আমি,বললাম
+212,II,Sujan (scribe),আমি,বললাম
+213,II,Medha,বৃষ্টি,বললাম
+214,II,Gautam,গৌতম,বললাম
+215,II,Gautam,গৌতম,বলল
+215,II,Sujan (scribe),আমি,বললাম
+217,II,Gautam,গৌতম,বলল
+217,II,Sujan (scribe),আমি,বললাম
+228,II,Medha,বৃষ্টি,বলল
+246,III,Medha,মেধা,বলল
+253,III,Medha,মেধা,বলল
+259,III,Medha,মেধা,জানতে চাইল
+263,III,Medha,মেধা,ভাবল
+268,III,Medha,মেধা,বলল
+284,III,Medha,মেধা,বলল
+285,III,Medha,মেধা,বলল
+286,III,Medha,মেধা,জিজ্ঞেস করল
+289,III,Debabrata,দেবব্রত,বলল
+299,III,Medha,মেধা,বলল
+304,III,Sujan (scribe),আমি,বললাম
+310,III,Debabrata,দেবব্রত,বলল
+316,III,Debabrata,দেবব্রত,বলল
+322,III,Medha,মেধা,বলল
+322,III,Debabrata,দেবব্রত,বলল
+324,III,Medha,মেধা,বলল
+325,III,Sujan (scribe),সুজন,বললেন
+326,III,Medha,মেধা,বলল
+327,III,Debabrata,দেবব্রত,বলল
+329,III,Medha,মেধা,বলল
+330,III,Sujan (scribe),সুজন,বললেন
+331,III,Debabrata,দেবব্রত,বলল
+334,III,Medha,মেধা,বলল
+335,III,Debabrata,দেবব্রত,বলল
+340,III,Medha,মেধা,বলল
+341,III,Debabrata,দেবব্রত,বলল
+342,III,Sujan (scribe),সুজন,বললেন
+343,III,Medha,মেধা,বলল
+345,III,Debabrata,দেবব্রত,জানতে চাইল
+346,III,Sujan (scribe),সুজন,বললেন
+350,III,Medha,মেধা,বলল
+353,III,Medha,মেধা,বলল
+353,III,Debabrata,দেবব্রত,বলল
+355,III,Debabrata,দেবব্রত,বলল
+357,III,Medha,মেধা,বলল
+358,III,Debabrata,দেবব্রত,ভাবল
+359,III,Debabrata,দেবব্রত,বলল
+361,III,Debabrata,দেবব্রত,বলল
+362,III,Medha,মেধা,বলল
+363,III,Debabrata,দেবব্রত,বলল
+364,III,Medha,মেধা,বলল
+366,III,Debabrata,দেবব্রত,বলল
+367,III,Medha,মেধা,বলল
+368,III,Debabrata,দেবব্রত,বলে উঠল
+373,III,Medha,মেধা,বলল
+374,III,Debabrata,দেবব্রত,বলল
+376,III,Debabrata,দেবব্রত,বলে উঠল
+377,III,Medha,মেধা,বলল
+379,III,Debabrata,দেবব্রত,বলল
+385,III,Debabrata,দেবব্রত,বলল
+388,III,Debabrata,দেবব্রত,বলে উঠল
+401,III,Medha,মেধা,ভাবল
+401,III,river,নদী,বলল
+406,III,Medha,মেধা,বলল
+409,III,Debabrata,দেবব্রত,বলল
+414,III,Debabrata,দেবব্রত,লিখল
+415,III,Medha,মেধা,বলল
+422,III,Sujan (scribe),আমি,বলে উঠলাম
+424,III,Sujan (scribe),আমি,বললাম
+442,III,Gautam,গৌতম,বলল
+449,III,Debabrata,দেবব্রত,বলল
+450,III,Sujan (scribe),আমি,বললাম
+453,III,river,নদী,চাইছে
+454,III,Medha,মেধা,বলল
+459,III,Sujan (scribe),আমি,বললাম
+462,III,Medha,মেধা,বলে উঠল
+463,III,Sujan (scribe),আমি,বললাম
+465,III,Debabrata,দেবব্রত,বলল
+467,III,Debabrata,দেবব্রত,বলে উঠল
+475,III,Gautam,গৌতম,বলল
+496,III,Medha,মেধা,বললাম
+496,III,Gautam,গৌতম,বলল
+509,IV,Sujan (scribe),আমি,বলে উঠলাম
+511,IV,Sujan (scribe),আমি,বললাম
+514,IV,Medha,মেধা,বললাম
+514,IV,Sujan (scribe),আমি,বললাম
+520,IV,Sujan (scribe),আমি,বললাম
+548,IV,Gautam,গৌতম,বলল
+553,IV,Gautam,গৌতম,বললাম
+560,IV,Sujata,সুজাতা,বলল
+561,IV,Gautam,গৌতম,বলল
+562,IV,Sujan (scribe),আমি,বললাম
+564,IV,Sujata,সুজাতা,বলল
+565,IV,Gautam,গৌতম,জানতে চাইল
+565,IV,Sujan (scribe),আমি,বললাম
+566,IV,Gautam,গৌতম,বলল
+569,IV,Sujata,সুজাতা,বলল
+570,IV,Gautam,গৌতম,বলল
+571,IV,Gautam,গৌতম,বলল
+571,IV,Sujan (scribe),আমি,বললাম
+571,IV,Sujan (scribe),আমি,বলল
+572,IV,Sujata,সুজাতা,বলল
+573,IV,Sujan (scribe),আমি,বললাম
+574,IV,Sujata,সুজাতা,বলল
+577,IV,Medha,মেধা,বলল
+582,IV,Medha,মেধা,বলছে
+636,IV,Gautam,গৌতম,বলল
+653,V,Sujan (scribe),আমি,বললাম
+654,V,Gautam,গৌতম,বলল
+655,V,Medha,মেধা,বলল
+656,V,Sujan (scribe),আমি,বললাম
+660,V,Gautam,গৌতম,বলল
+661,V,Debabrata,দেবব্রত,বলল
+662,V,Debabrata,দেবব্রত,বলল
+662,V,Gautam,গৌতম,বলল
+664,V,Sujan (scribe),আমি,বললাম
+666,V,Sujan (scribe),আমি,বললাম
+670,V,Medha,মেধা,বলল
+670,V,Gautam,গৌতম,বলল
+671,V,Gautam,গৌতম,বলল
+674,V,Sujan (scribe),আমি,বলে উঠলাম
+676,V,Sujan (scribe),আমি,বললাম
+678,V,Sujan (scribe),আমি,বললাম
+696,V,Debabrata,দেবব্রত,বললেন
+704,V,Medha,মেধা,বলল
+707,V,Medha,মেধা,বললাম
+711,V,Sujan (scribe),আমি,বললাম
+713,V,Debabrata,দেবব্রত,চাইছে
+716,V,Medha,মেধা,বলল
+718,V,Debabrata,দেবব্রত,বলল
+719,V,Sujan (scribe),আমি,বললাম
+721,V,Medha,মেধা,বলে উঠল
+722,V,Medha,মেধা,বলল
+723,V,Debabrata,দেবব্রত,বললাম
+723,V,Sujan (scribe),আমি,বললাম
+728,V,Medha,মেধা,বললাম
+728,V,Sujan (scribe),আমি,বললাম
+729,V,Medha,মেধা,বলল
+730,V,Debabrata,দেবব্রত,বলল
+747,V,Debabrata,দেবব্রত,বললাম
+755,V,river,ইছামতী,বললেন
+773,V,Medha,মেধা,বলল
+780,V,Medha,মেধা,বলল
+781,V,Medha,মেধা,বলল
+787,V,Medha,মেধা,বলল
+799,V,Sujan (scribe),আমি,বলে উঠলাম
+802,V,Debabrata,দেবব্রত,জানতে চাইল
+811,V,Medha,মেধা,বলল
+821,V,Sujan (scribe),আমি,বললাম
+822,V,Gautam,গৌতম,বলল
+822,V,Sujan (scribe),আমি,বললাম
+824,V,Medha,মেধা,বলল
+825,V,Sujata,সুজাতা,বলল
+826,V,Sujan (scribe),আমি,বললাম
+827,V,Gautam,গৌতম,বলল
+828,V,Debabrata,দেবব্রত,বলে উঠল
+830,V,Sujan (scribe),আমি,বললাম
+832,V,Medha,মেধা,বলল
+832,V,Sujata,সুজাতা,বলল
+833,V,Medha,মেধা,বলল
+833,V,Debabrata,দেবব্রত,বলল
+833,V,Sujata,সুজাতা,বলল
+837,V,Sujata,সুজাতা,বলল
+839,V,Gautam,গৌতম,বলল
+841,V,Gautam,গৌতম,বলল
+845,V,Medha,মেধা,বলল
+846,V,Debabrata,দেবব্রত,বলল
+848,V,Gautam,গৌতম,বলল
+850,V,Gautam,গৌতম,বলল
+852,V,Medha,মেধা,বলল
+853,V,Sujan (scribe),আমি,বললাম
+863,V,Gautam,গৌতম,বলল
+864,V,Medha,মেধা,বলল
+865,V,Medha,মেধা,বলছে
+865,V,Debabrata,দেবব্রত,বলল
+866,V,Debabrata,দেবব্রত,বললাম
+867,V,Debabrata,দেবব্রত,বলল
+868,V,Medha,মেধা,বলল
+869,V,Medha,মেধা,বলল
+870,V,Debabrata,দেবব্রত,বলল
+872,V,Sujan (scribe),আমি,ভাবলাম
+873,V,Gautam,গৌতম,বলল
+874,V,Sujan (scribe),আমি,বললাম
+875,V,Medha,মেধা,বলল
+876,V,Gautam,গৌতম,বলল
+878,V,Gautam,গৌতম,বলছে
+879,V,Debabrata,দেবব্রত,বলে উঠল
+880,V,Medha,মেধা,বলল
+880,V,Gautam,গৌতম,বলল
+880,V,Sujan (scribe),আমি,বললাম
+881,V,Medha,মেধা,বলল
+883,V,Sujata,সুজাতা,বলল
+889,V,Sujata,সুজাতা,বলল
+890,V,Medha,মেধা,বলল
+892,V,Sujata,সুজাতা,বলল
+897,V,Medha,মেধা,বলল
+897,V,Sujata,সুজাতা,জানতে চাইল
+898,V,Debabrata,দেবব্রত,বলে উঠল
+913,V,Debabrata,দেবব্রত,বলল
+914,V,Sujan (scribe),আমি,বললাম
+916,V,Medha,মেধা,বলল
+918,V,Medha,মেধা,বলল
+926,V,Medha,মেধা,বলল
+935,V,Sujan (scribe),আমি,বললাম
+970,V,Medha,মেধা,বলল
+973,V,Sujan (scribe),আমি,বললাম
+974,V,Debabrata,দেবব্রত,বলল
+975,V,Medha,মেধা,বলল
+979,V,Medha,মেধা,বলল
+981,V,Medha,মেধা,বলল
+982,V,Sujan (scribe),আমি,বললাম
+983,V,Medha,মেধা,বলল
+983,V,Debabrata,দেবব্রত,বলল
+987,V,Debabrata,দেবব্রত,বলল
+989,V,Medha,মেধা,বলল
+989,V,Debabrata,দেবব্রত,বলল
+989,V,Sujan (scribe),আমি,বললাম
+1001,V,Sujan (scribe),আমি,বললাম
+1012,V,Sujan (scribe),আমি,বললাম
+1026,VI,Medha,মেধা,বলল
+1027,VI,Sujan (scribe),আমি,বললাম
+1028,VI,Medha,মেধা,বলল
+1029,VI,Sujan (scribe),আমি,বললাম
+1034,VI,Medha,মেধা,বলছে
+1035,VI,Medha,মেধা,বলে উঠল
+1037,VI,Sujan (scribe),আমি,বললাম
+1044,VI,Debabrata,দেবব্রত,ডাকল
+1072,VI,Debabrata,দেবব্রত,বলল
+1098,VI,Debabrata,দেবব্রত,বলল
+1100,VI,Debabrata,দেবব্রত,বলল
+1101,VI,Sujan (scribe),আমি,বললাম
+1103,VI,Sujan (scribe),আমি,বললাম
+1106,VI,Debabrata,দেবব্রত,বলল
+1108,VI,Debabrata,দেবব্রত,বলল

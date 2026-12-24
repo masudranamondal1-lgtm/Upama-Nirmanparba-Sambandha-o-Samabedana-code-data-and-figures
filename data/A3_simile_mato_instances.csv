@@ -1,0 +1,107 @@
+para,section,source_word,source_domain,other_domains
+8,ভালো মানুষের গল্প,সুজনের,other,none
+18,ভালো মানুষের গল্প,ঠাকুরের,other,none
+22,ভালো মানুষের গল্প,কথা,other,human
+31,ভালো মানুষের গল্প,বাবার,human,none
+31,ভালো মানুষের গল্প,কোনও,other,none
+31,ভালো মানুষের গল্প,কুকুর-বেড়ালের,other,human
+31,ভালো মানুষের গল্প,জন্মের,human,riverhuman
+44,ভালো মানুষের গল্প,কথা,other,none
+50,ভালো মানুষের গল্প,আপনার,other,none
+58,ভালো মানুষের গল্প,ইশারা,other,none
+61,[scribe frame 1],নদীর,river,human
+63,[scribe frame 1],ক্যাবলার,other,none
+65,[scribe frame 1],অণুর,other,none
+100,আলোমাখা হৃৎপিণ্ডের কথা,মেয়েদের,human,human
+107,আলোমাখা হৃৎপিণ্ডের কথা,মাইনের,other,human
+132,স্বপ্নবীজ,আগের,other,human
+134,স্বপ্নবীজ,ছাত্রীর,other,none
+136,স্বপ্নবীজ,লতার,other,none
+142,স্বপ্নবীজ,কবিতার,other,none
+146,স্বপ্নবীজ,আবৃত্তির,other,none
+166,স্বপ্নবীজ,কোলাহলের,other,human
+171,স্বপ্নবীজ,বলার,other,none
+172,স্বপ্নবীজ,জানানোর,other,none
+172,স্বপ্নবীজ,ফলের,other,none
+213,[scribe frame 3],রাজনৈতিক,other,none
+219,[scribe frame 3],আনিসের,other,none
+223,[scribe frame 3],বনাঞ্চলের,other,none
+228,[scribe frame 3],এলাকার,other,none
+236,ব্রীজের উপর থেকে নদীজলে দেখা বিষাদ,করার,other,none
+255,ব্রীজের উপর থেকে নদীজলে দেখা বিষাদ,নেশার,other,river
+282,ব্রীজের উপর থেকে নদীজলে দেখা বিষাদ,নদীর,river,riverhuman
+300,ব্রীজের উপর থেকে নদীজলে দেখা বিষাদ,শাপলার,other,none
+335,ব্রীজের উপর থেকে নদীজলে দেখা বিষাদ,আবৃত্তির,other,human
+394,ব্রীজের উপর থেকে নদীজলে দেখা বিষাদ,দেওয়ার,other,human
+433,যত্নশীল নির্মাণের গল্প,অন্ধকারের,other,none
+443,যত্নশীল নির্মাণের গল্প,আজকের,other,none
+451,যত্নশীল নির্মাণের গল্প,আমার,other,river
+452,যত্নশীল নির্মাণের গল্প,নদীর,river,riverhuman
+479,[scribe frame 4],স্বপ্নের,human,none
+489,[scribe frame 4],মানুষের,human,river
+493,[scribe frame 4],নদীর,river,riverhuman
+493,[scribe frame 4],মানুষের,human,riverhuman
+496,[scribe frame 4],নদীর,river,human
+496,[scribe frame 4],মেধার,other,riverhuman
+499,প্রতিবেদন-১,দেওয়ার,other,none
+521,প্রতিবেদন-১,পড়ার,other,none
+545,প্রতিবেদন-২,নদীর,river,none
+547,প্রতিবেদন-২,নিজের,other,none
+547,প্রতিবেদন-২,নদীর,river,none
+548,প্রতিবেদন-২,মিত্রের,other,none
+551,প্রতিবেদন-২,নদীর,river,river
+568,প্রতিবেদন-২,তোর,other,human
+574,প্রতিবেদন-২,আমাদের,other,none
+589,প্রতিবেদন-২,কথা,other,none
+593,প্রতিবেদন-২,বৃষ্টির,other,none
+593,প্রতিবেদন-২,নদীর,river,none
+607,প্রতিবেদন-৩,মানুষের,human,riverhuman
+634,প্রতিবেদন-৩,মানুষের,human,riverhuman
+634,প্রতিবেদন-৩,মানুষের,human,none
+636,প্রতিবেদন-৩,নদীর,river,none
+648,প্রতিবেদন-৩,তোদের,other,human
+674,নির্মাণপর্ব-১,অ্যান্টেনার,other,none
+674,নির্মাণপর্ব-১,নদীর,river,none
+678,নির্মাণপর্ব-১,ভাবনা,other,human
+680,নির্মাণপর্ব-১,নদীর,river,river
+683,নির্মাণপর্ব-১,নদীর,river,human
+691,নির্মাণপর্ব-১,নদীর,river,none
+691,নির্মাণপর্ব-১,আমার,other,human
+694,নির্মাণপর্ব-১,ইচ্ছে,other,river
+696,নির্মাণপর্ব-১,গানের,other,none
+696,নির্মাণপর্ব-১,নদীর,river,human
+700,নির্মাণপর্ব-১,নদীর,river,human
+702,নির্মাণপর্ব-১,নারীরই,human,river
+703,নির্মাণপর্ব-১,হওয়ার,other,river
+720,নির্মাণপর্ব-২,মানুষের,human,river
+734,নির্মাণপর্ব-২,বান্দোয়ানের,other,none
+746,নির্মাণপর্ব-২,দেবব্রতর,other,none
+746,নির্মাণপর্ব-২,জয়তীর,other,none
+755,নির্মাণপর্ব-২,আপনার,other,none
+761,নির্মাণপর্ব-২,কিলোমিটার,other,none
+761,নির্মাণপর্ব-২,মায়ের,human,riverhuman
+773,নির্মাণপর্ব-৩,শেওলার,other,none
+773,নির্মাণপর্ব-৩,লতার,other,none
+803,নির্মাণপর্ব-৩,পরিকল্পনা,other,none
+845,নির্মাণপর্ব-৩,ক্যানসারের,other,none
+848,নির্মাণপর্ব-৩,ঘোষণাপত্রের,other,none
+884,নির্মাণপর্ব-৩,বলার,other,none
+912,নির্মাণপর্ব-৪,যৌথপরিবারের,other,riverhuman
+938,ভালো মানুষের গল্প-২,সেই,other,none
+941,ভালো মানুষের গল্প-২,নদীধারারই,river,none
+942,ভালো মানুষের গল্প-২,নদীধারার,river,none
+945,ভালো মানুষের গল্প-২,স্রোতের,river,riverhuman
+949,ভালো মানুষের গল্প-২,নদীর,river,riverhuman
+952,ভালো মানুষের গল্প-২,বলার,other,none
+958,ভালো মানুষের গল্প-২,বোনের,other,river
+965,নির্মাণপর্ব-৫,দেবব্রতর,other,river
+966,নির্মাণপর্ব-৫,কুট্টেমপেরুর,other,river
+966,নির্মাণপর্ব-৫,কুট্টেমপেরুর,other,river
+988,নির্মাণপর্ব-৫,করবার,other,riverhuman
+1000,নির্মাণপর্ব-৬,ইছামতীর,river,riverhuman
+1012,নির্মাণপর্ব-৬,নদীর,river,none
+1012,নির্মাণপর্ব-৬,সম্মোহকের,other,riverhuman
+1035,অন্তিম পর্বের পূর্ব কথন,গাছটির,other,human
+1035,অন্তিম পর্বের পূর্ব কথন,মায়ের,human,riverhuman
+1035,অন্তিম পর্বের পূর্ব কথন,বউয়ের,other,riverhuman
+1111,স্বপ্নবীজ-দুই,সাগরের,river,river

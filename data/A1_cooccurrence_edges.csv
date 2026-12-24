@@ -1,0 +1,547 @@
+source,target,weight,source_kind,target_kind
+দেবব্রত,মেধা,90,human,human
+দেবব্রত,নদী (generic),88,human,river/water
+নদী (generic),মেধা,68,river/water,human
+গৌতম,সুজাতা,41,human,human
+গৌতম,নদী (generic),32,human,river/water
+দেবব্রত,গৌতম,24,human,human
+গৌতম,মেধা,22,human,human
+নদী (generic),সুজাতা,18,river/water,human
+আদালত,নদী (generic),18,institution,river/water
+নদী (generic),উপমা,17,river/water,text/sign
+নদী (generic),ইছামতী,17,river/water,river/water
+বাংলাদেশ,নদী (generic),17,place,river/water
+পাঠক (reader),নদী (generic),13,human,river/water
+দেবব্রত,ইছামতী,12,human,river/water
+দেবব্রত,মিছিল,11,human,institution
+পাঠক (reader),মেধা,11,human,human
+মরালী,নদী (generic),11,river/water,river/water
+নদীর জীবন্ত সত্তা,নদী (generic),11,text/sign,river/water
+মেধা,সুজাতা,10,human,human
+কচুরিপানা,নদী (generic),10,other living,river/water
+দেবব্রত,সুনীলদা,10,human,human
+সুজন মিত্র,মেধা,10,human,human
+মিছিল,মেধা,9,institution,human
+নদী (generic),যমুনা,9,river/water,river/water
+আনিস,মেধা,8,human,human
+দেবব্রত,সুজাতা,8,human,human
+সুজন মিত্র,দেবব্রত,8,human,human
+দেবব্রত,পাঠক (reader),7,human,human
+সুজন মিত্র,নদী (generic),7,human,river/water
+দেবব্রত,উপমা,7,human,text/sign
+নদী (generic),সরকার,7,river/water,institution
+দেবব্রত,ব্রীজ,7,human,technical/built
+লেখক (writer-function),নদী (generic),6,human,river/water
+নদী (generic),ব্রীজ,6,river/water,technical/built
+নদী (generic),বন্যা,6,river/water,river/water
+নদী (generic),হাইকোর্ট,6,river/water,institution
+মেধা,সুনীলদা,6,human,human
+নদী (generic),আইন,6,river/water,institution
+মিছিল,নদী (generic),6,institution,river/water
+গৌতম,ইছামতী,6,human,river/water
+মরালী,যমুনা,6,river/water,river/water
+তুরাগ,নদী (generic),6,river/water,river/water
+এক ছিল ইছামতী,ইছামতী,5,text/sign,river/water
+নদীর জীবন্ত সত্তা,আদালত,5,text/sign,institution
+নদীর জীবন্ত সত্তা,বাংলাদেশ,5,text/sign,place
+দেবব্রত,মরালী,5,human,river/water
+মাছ,নদী (generic),5,other living,river/water
+গঙ্গা,যমুনা,5,river/water,river/water
+নদী (generic),নদী বাঁচাও,5,river/water,institution
+খাল,নদী (generic),5,river/water,river/water
+গঙ্গা,নদী (generic),5,river/water,river/water
+স্বপ্নবীজ,সুজাতা,5,text/sign,human
+গৌতম,পাঠক (reader),4,human,human
+ইছামতী,যমুনা,4,river/water,river/water
+দেবব্রত,বাংলাদেশ,4,human,place
+গৌতম,আনিস,4,human,human
+উপমা,মেধা,4,text/sign,human
+মহিলা সমিতি,শ্রীমা মহিলা সমিতি,4,institution,institution
+নদী (generic),নদীয়া,4,river/water,place
+নদী (generic),এক ছিল ইছামতী,4,river/water,text/sign
+কচুরিপানা,ইছামতী,4,other living,river/water
+দেবব্রত,সুনীল চন্দ্র দাস,4,human,human
+ইছামতী,মেধা,4,river/water,human
+নদী (generic),লিলি,4,river/water,human
+মাজদিয়া,কচুরিপানা,4,place,other living
+মাজদিয়া,নদী (generic),4,place,river/water
+লেখক (writer-function),ইছামতী,4,human,river/water
+লেখক (writer-function),পাঠক (reader),4,human,human
+দেবব্রত,আইন,4,human,institution
+মুসলমান,মেধা,4,human,human
+বাংলাদেশ,আইন,4,place,institution
+পাঠক (reader),ইছামতী,4,human,river/water
+রেলব্রীজ,নদী (generic),4,technical/built,river/water
+বাংলাদেশ,হাইকোর্ট,4,place,institution
+গৌতম,স্বপ্নবীজ,4,human,text/sign
+দেবব্রত,লেখক (writer-function),4,human,human
+মেধা,ব্রীজ,4,human,technical/built
+সুজন মিত্র,গৌতম,4,human,human
+সুজন মিত্র,মিছিল,4,human,institution
+তুরাগ,নদীর জীবন্ত সত্তা,3,river/water,text/sign
+মাজদিয়া,দত্তফুলিয়া,3,place,place
+তুরাগ,বাংলাদেশ,3,river/water,place
+নদী (generic),ধান,3,river/water,other living
+তুরাগ,হাইকোর্ট,3,river/water,institution
+সরকার,ইছামতী,3,institution,river/water
+নদী (generic),জোয়ার,3,river/water,river/water
+স্কুল,মেধা,3,technical/built,human
+নদী (generic),ঢাকা,3,river/water,place
+খাল,বাংলাদেশ,3,river/water,place
+রেলব্রীজ,মরালী,3,technical/built,river/water
+নদী (generic),শ্যাওলা,3,river/water,other living
+বিল,নদী (generic),3,river/water,river/water
+নদী (generic),ভাঙন,3,river/water,river/water
+গৌতম,কলেজ,3,human,technical/built
+লিলি,সূর্য,3,human,human
+দত্তফুলিয়া,নদী (generic),3,place,river/water
+নদী (generic),পাবাখালি,3,river/water,place
+নদী (generic),সুনীল চন্দ্র দাস,3,river/water,human
+আদালত,আইন,3,institution,institution
+আদালত,যমুনা,3,institution,river/water
+পত্রিকা,মেধা,3,text/sign,human
+মরালী,সুনীল চন্দ্র দাস,3,river/water,human
+আদালত,বাংলাদেশ,3,institution,place
+নদী (generic),সুন্দরবন,3,river/water,river/water
+নদী (generic),যশোর,3,river/water,place
+আদিবাসী,নদী (generic),3,human,river/water
+মুসলমান,আনিস,3,human,human
+নদী (generic),সূর্য,3,river/water,human
+মরালী,নদীয়া,3,river/water,place
+ইছামতী ওয়াক,ইছামতী,3,institution,river/water
+বাংলাদেশ,পাঠক (reader),3,place,human
+দেবব্রত,যমুনা,3,human,river/water
+কচুরিপানা,মাছ,3,other living,other living
+দেবব্রত,বাঁওড়,3,human,river/water
+দেবব্রত,বিল,3,human,river/water
+কচুরিপানা,দত্তফুলিয়া,3,other living,place
+বাঁওড়,নদী (generic),3,river/water,river/water
+ইছামতী,বাণী সরস্বতী,3,river/water,human
+বাংলাদেশ,মেধা,3,place,human
+মেধা,সুনীল চন্দ্র দাস,3,human,human
+নদী (generic),নৌকা,3,river/water,technical/built
+বিল,বাঁওড়,3,river/water,river/water
+দেবব্রত,সরকার,3,human,institution
+গঙ্গা,মেধা,3,river/water,human
+কলেজ,মেধা,3,technical/built,human
+কলেজ,সুজাতা,3,technical/built,human
+কচুরিপানা,বন্যা,2,other living,river/water
+কচুরিপানা,বাণী সরস্বতী,2,other living,human
+কচুরিপানা,শ্রীমা মহিলা সমিতি,2,other living,institution
+কচুরিপানা,সরকার,2,other living,institution
+কচুরিপানা,সুন্দরবন,2,other living,river/water
+পদ্মা,নদী (generic),2,river/water,river/water
+পঞ্চায়েত,নদী (generic),2,institution,river/water
+বাঁওড়,বন্যা,2,river/water,river/water
+কলেজ,স্কুল,2,technical/built,technical/built
+দত্তফুলিয়া,সুন্দরবন,2,place,river/water
+দত্তফুলিয়া,ইছামতী,2,place,river/water
+গৌতম,বন্যা,2,human,river/water
+গৌতম,রাজনৈতিক দল,2,human,institution
+গৌতম,যশোর,2,human,place
+শ্রীমা মহিলা সমিতি,বাণী সরস্বতী,2,institution,human
+দত্তফুলিয়া,মাছ,2,place,other living
+শ্রীমা মহিলা সমিতি,সরকার,2,institution,institution
+কচুরিপানা,রেলব্রীজ,2,other living,technical/built
+গৌতম,সূর্য,2,human,human
+গৌতম,লিলি,2,human,human
+গৌতম,এক ছিল ইছামতী,2,human,text/sign
+শ্রীমা মহিলা সমিতি,ইছামতী,2,institution,river/water
+রেলব্রীজ,নদীয়া,2,technical/built,place
+নদী (generic),পত্রিকা,2,river/water,text/sign
+বিল,বন্যা,2,river/water,river/water
+রেলব্রীজ,মাছ,2,technical/built,other living
+রেলব্রীজ,দত্তফুলিয়া,2,technical/built,place
+রেলব্রীজ,মেধা,2,technical/built,human
+মিছিল,সুনীলদা,2,institution,human
+রেলব্রীজ,ইছামতী,2,technical/built,river/water
+নদী (generic),কোর্ট,2,river/water,institution
+পাঠক (reader),উপমা,2,human,text/sign
+নদী (generic),ভালো মানুষের গল্প,2,river/water,text/sign
+মাজদিয়া,সুন্দরবন,2,place,river/water
+মাজদিয়া,রেলব্রীজ,2,place,technical/built
+পদ্মা,ইছামতী,2,river/water,river/water
+মাজদিয়া,মাছ,2,place,other living
+রাজনৈতিক দল,আনিস,2,institution,human
+বাংলাদেশ,পদ্মা,2,place,river/water
+বাংলাদেশ,মাছ,2,place,other living
+মাজদিয়া,ইছামতী,2,place,river/water
+কচুরিপানা,নদী বাঁচাও,2,other living,institution
+মরালী,ইছামতী,2,river/water,river/water
+কচুরিপানা,শ্যাওলা,2,other living,other living
+মাছ,ইছামতী,2,other living,river/water
+কচুরিপানা,সুজাতা,2,other living,human
+আদিবাসী,আইন,2,human,institution
+নদী (generic),শ্রীমা মহিলা সমিতি,2,river/water,institution
+মরালী,বন্যা,2,river/water,river/water
+মরালী,মেধা,2,river/water,human
+রেলব্রীজ,সুনীল চন্দ্র দাস,2,technical/built,human
+পদ্মা,পাঠক (reader),2,river/water,human
+দেবব্রত,নৌকা,2,human,technical/built
+দেবব্রত,ধান,2,human,other living
+নদীর জীবন্ত সত্তা,আইন,2,text/sign,institution
+নদীর জীবন্ত সত্তা,হাইকোর্ট,2,text/sign,institution
+গঙ্গা,নদীর জীবন্ত সত্তা,2,river/water,text/sign
+গঙ্গা,আদালত,2,river/water,institution
+নদীয়া,যমুনা,2,place,river/water
+গঙ্গা,পাঠক (reader),2,river/water,human
+নদীয়া,বন্যা,2,place,river/water
+দেবব্রত,যশোর,2,human,place
+দেবব্রত,খাল,2,human,river/water
+মেধা,নৌকা,2,human,technical/built
+দেবব্রত,রেলব্রীজ,2,human,technical/built
+গঙ্গা,দেবব্রত,2,river/water,human
+সরকার,বাণী সরস্বতী,2,institution,human
+মেধা,আইন,2,human,institution
+খাল,বিল,2,river/water,river/water
+খাল,বাঁওড়,2,river/water,river/water
+স্কুল,সুজাতা,2,technical/built,human
+খাল,ইছামতী,2,river/water,river/water
+লেখক (writer-function),মেধা,2,human,human
+কোর্ট,আইন,2,institution,institution
+লেখক (writer-function),আদিবাসী,2,human,human
+লেখক (writer-function),এক ছিল ইছামতী,2,human,text/sign
+খরা,মেধা,2,river/water,human
+দেবব্রত,বন্যা,2,human,river/water
+দেবব্রত,পত্রিকা,2,human,text/sign
+মহিলা সমিতি,নদী (generic),2,institution,river/water
+দেবব্রত,কচুরিপানা,2,human,other living
+মহিলা সমিতি,বাণী সরস্বতী,2,institution,human
+দেবব্রত,শ্যাওলা,2,human,other living
+দেবব্রত,নদী বাঁচাও,2,human,institution
+মহিলা সমিতি,কচুরিপানা,2,institution,other living
+মেধা,পাবাখালি,2,human,place
+মেধা,স্বপ্নবীজ,2,human,text/sign
+মহিলা সমিতি,ইছামতী,2,institution,river/water
+মহিলা সমিতি,সরকার,2,institution,institution
+সুজন মিত্র,ইছামতী,2,human,river/water
+মেধা,নদী বাঁচাও,2,human,institution
+দেবব্রত,আদালত,2,human,institution
+মেধা,শ্যাওলা,2,human,other living
+সুজন মিত্র,পাঠক (reader),2,human,human
+নৌকা,সুজাতা,2,technical/built,human
+দেবব্রত,কোর্ট,2,human,institution
+সুজন মিত্র,লেখক (writer-function),2,human,human
+মেধা,সূর্য,2,human,human
+রবীন্দ্রনাথ,নদী (generic),2,human,river/water
+দেবব্রত,সূর্য,2,human,human
+মিছিল,লিলি,1,institution,human
+মিছিল,নদী বাঁচাও,1,institution,institution
+মেধা,বন্যা,1,human,river/water
+পাঠক (reader),আইন,1,human,institution
+মিছিল,সূর্য,1,institution,human
+কোর্ট,হাইকোর্ট,1,institution,institution
+মেধা,যমুনা,1,human,river/water
+পাঠক (reader),হাইকোর্ট,1,human,institution
+মেধা,উদ্বাস্তু,1,human,human
+পাঠক (reader),পত্রিকা,1,human,text/sign
+পাঠক (reader),ভালো মানুষের গল্প,1,human,text/sign
+স্কুল,সূর্য,1,technical/built,human
+পাঠক (reader),আনিস,1,human,human
+পাঠক (reader),নদী বাঁচাও,1,human,institution
+মিছিল,এক ছিল ইছামতী,1,institution,text/sign
+নদী বাঁচাও,শ্যাওলা,1,institution,other living
+মাছ,সুজাতা,1,other living,human
+নদী বাঁচাও,আইন,1,institution,institution
+মাছ,নৌকা,1,other living,technical/built
+মাছ,নদী বাঁচাও,1,other living,institution
+মাছ,ঢাকা,1,other living,place
+নদী বাঁচাও,সূর্য,1,institution,human
+মাছ,ভাঙন,1,other living,river/water
+যমুনা,বন্যা,1,river/water,river/water
+মাছ,হাইকোর্ট,1,other living,institution
+নদী বাঁচাও,নৌকা,1,institution,technical/built
+নদী বাঁচাও,সুজাতা,1,institution,human
+মাছ,আইন,1,other living,institution
+পদ্মা,সুন্দরবন,1,river/water,river/water
+পদ্মা,যমুনা,1,river/water,river/water
+পদ্মা,মাছ,1,river/water,other living
+পদ্মা,নদীয়া,1,river/water,place
+সূর্য,সুজাতা,1,human,human
+মাছ,ধান,1,other living,other living
+মিছিল,ইছামতী,1,institution,river/water
+যমুনা,যশোর,1,river/water,place
+মিছিল,উদ্বাস্তু,1,institution,human
+বন্যা,বাণী সরস্বতী,1,river/water,human
+বন্যা,সুনীল চন্দ্র দাস,1,river/water,human
+মিছিল,ব্রীজ,1,institution,technical/built
+মিছিল,আনিস,1,institution,human
+মিছিল,ভালো মানুষের গল্প,1,institution,text/sign
+বন্যা,পাবাখালি,1,river/water,place
+উদ্বাস্তু,নৌকা,1,human,technical/built
+মাছ,সরকার,1,other living,institution
+ধান,ব্রীজ,1,other living,technical/built
+মাছ,শ্রীমা মহিলা সমিতি,1,other living,institution
+মাছ,বাণী সরস্বতী,1,other living,human
+ধান,যশোর,1,other living,place
+মাছ,সুন্দরবন,1,other living,river/water
+উদ্বাস্তু,সুনীলদা,1,human,human
+মাছ,যমুনা,1,other living,river/water
+মাছ,নদীয়া,1,other living,place
+হাইকোর্ট,আইন,1,institution,institution
+নদীয়া,সুন্দরবন,1,place,river/water
+নদীয়া,ইছামতী,1,place,river/water
+এক ছিল ইছামতী,সূর্য,1,text/sign,human
+এক ছিল ইছামতী,নদী বাঁচাও,1,text/sign,institution
+নদী (generic),স্কুল,1,river/water,technical/built
+এক ছিল ইছামতী,মেধা,1,text/sign,human
+এক ছিল ইছামতী,বাণী সরস্বতী,1,text/sign,human
+ইছামতী ওয়াক,সরকার,1,institution,institution
+ইছামতী ওয়াক,বাণী সরস্বতী,1,institution,human
+ইছামতী ওয়াক,বন্যা,1,institution,river/water
+ইছামতী ওয়াক,মেধা,1,institution,human
+ঢাকা,সুজাতা,1,place,human
+ঢাকা,নৌকা,1,place,technical/built
+ঢাকা,নদী বাঁচাও,1,place,institution
+নদী (generic),বাণী সরস্বতী,1,river/water,human
+ইছামতী,যশোর,1,river/water,place
+উপমা,যমুনা,1,text/sign,river/water
+লিলি,মেধা,1,human,human
+লিলি,সুজাতা,1,human,human
+উপমা,ইছামতী,1,text/sign,river/water
+লিলি,স্কুল,1,human,technical/built
+উপমা,সুজাতা,1,text/sign,human
+লিলি,ইছামতী,1,human,river/water
+ভাঙন,বন্যা,1,river/water,river/water
+উপমা,নদী বাঁচাও,1,text/sign,institution
+লিলি,এক ছিল ইছামতী,1,human,text/sign
+লিলি,নদী বাঁচাও,1,human,institution
+শ্রীমা মহিলা সমিতি,বন্যা,1,institution,river/water
+শ্রীমা মহিলা সমিতি,ইছামতী ওয়াক,1,institution,institution
+ভাঙন,ধান,1,river/water,other living
+ভাঙন,মেধা,1,river/water,human
+নদী (generic),আনিস,1,river/water,human
+উপমা,পত্রিকা,1,text/sign,text/sign
+ইছামতী,নদী বাঁচাও,1,river/water,institution
+বাঁওড়,সুনীল চন্দ্র দাস,1,river/water,human
+বাঁওড়,মেধা,1,river/water,human
+ইছামতী,সূর্য,1,river/water,human
+ইছামতী,বন্যা,1,river/water,river/water
+ইছামতী,ধান,1,river/water,other living
+ইছামতী,ব্রীজ,1,river/water,technical/built
+নদীয়া,মেধা,1,place,human
+বাঁওড়,ভাঙন,1,river/water,river/water
+বাঁওড়,যশোর,1,river/water,place
+বাঁওড়,ব্রীজ,1,river/water,technical/built
+বাঁওড়,ধান,1,river/water,other living
+বাঁওড়,ইছামতী,1,river/water,river/water
+গঙ্গা,উপমা,1,river/water,text/sign
+পাঠক (reader),এক ছিল ইছামতী,1,human,text/sign
+পাঠক (reader),শ্রীমা মহিলা সমিতি,1,human,institution
+বাঁওড়,নদীয়া,1,river/water,place
+নদীয়া,সুনীল চন্দ্র দাস,1,place,human
+সরকার,মেধা,1,institution,human
+নদী (generic),ইছামতী ওয়াক,1,river/water,institution
+সরকার,আইন,1,institution,institution
+সরকার,নদী বাঁচাও,1,institution,institution
+সরকার,বন্যা,1,institution,river/water
+সরকার,সুনীল চন্দ্র দাস,1,institution,human
+সুন্দরবন,পাবাখালি,1,river/water,place
+ভালো মানুষের গল্প,মেধা,1,text/sign,human
+পত্রিকা,সুজাতা,1,text/sign,human
+পত্রিকা,স্বপ্নবীজ,1,text/sign,text/sign
+পত্রিকা,নদী বাঁচাও,1,text/sign,institution
+নদী (generic),সুনীলদা,1,river/water,human
+সুন্দরবন,ইছামতী,1,river/water,river/water
+সুন্দরবন,যমুনা,1,river/water,river/water
+সুন্দরবন,জোয়ার,1,river/water,river/water
+সরকার,যমুনা,1,institution,river/water
+খাল,আদালত,1,river/water,institution
+খাল,সুন্দরবন,1,river/water,river/water
+খাল,রেলব্রীজ,1,river/water,technical/built
+খাল,যমুনা,1,river/water,river/water
+খাল,মাজদিয়া,1,river/water,place
+খাল,মাছ,1,river/water,other living
+খাল,মরালী,1,river/water,river/water
+খাল,পদ্মা,1,river/water,river/water
+খাল,নদীয়া,1,river/water,place
+খাল,দত্তফুলিয়া,1,river/water,place
+খাল,কচুরিপানা,1,river/water,other living
+যশোর,ব্রীজ,1,place,technical/built
+খাল,বন্যা,1,river/water,river/water
+খাল,গৌতম,1,river/water,human
+খাল,যশোর,1,river/water,place
+খাল,ব্রীজ,1,river/water,technical/built
+খাল,ধান,1,river/water,other living
+খাল,নৌকা,1,river/water,technical/built
+লেখক (writer-function),সুনীল চন্দ্র দাস,1,human,human
+লেখক (writer-function),বাংলাদেশ,1,human,place
+লেখক (writer-function),পদ্মা,1,human,river/water
+লেখক (writer-function),নদীর জীবন্ত সত্তা,1,human,text/sign
+লেখক (writer-function),আইন,1,human,institution
+খাল,ভাঙন,1,river/water,river/water
+গৌতম,ইছামতী ওয়াক,1,human,institution
+গৌতম,মিছিল,1,human,institution
+গৌতম,পত্রিকা,1,human,text/sign
+মহিলা সমিতি,রেলব্রীজ,1,institution,technical/built
+মহিলা সমিতি,মাজদিয়া,1,institution,place
+মহিলা সমিতি,মাছ,1,institution,other living
+মহিলা সমিতি,দত্তফুলিয়া,1,institution,place
+মহিলা সমিতি,পাঠক (reader),1,institution,human
+মহিলা সমিতি,বন্যা,1,institution,river/water
+মহিলা সমিতি,ইছামতী ওয়াক,1,institution,institution
+মামলা,কোর্ট,1,institution,institution
+নদীর জীবন্ত সত্তা,সুজাতা,1,text/sign,human
+মামলা,যমুনা,1,institution,river/water
+মামলা,আদালত,1,institution,institution
+রবীন্দ্রনাথ,গৌতম,1,human,human
+রবীন্দ্রনাথ,মিছিল,1,human,institution
+রবীন্দ্রনাথ,ভালো মানুষের গল্প,1,human,text/sign
+নদীর জীবন্ত সত্তা,মেধা,1,text/sign,human
+নদীর জীবন্ত সত্তা,পাঠক (reader),1,text/sign,human
+নদীর জীবন্ত সত্তা,পদ্মা,1,text/sign,river/water
+নদীর জীবন্ত সত্তা,আদিবাসী,1,text/sign,human
+নদীর জীবন্ত সত্তা,সরকার,1,text/sign,institution
+নদীর জীবন্ত সত্তা,নদী বাঁচাও,1,text/sign,institution
+নদীর জীবন্ত সত্তা,যমুনা,1,text/sign,river/water
+মামলা,আইন,1,institution,institution
+গঙ্গা,আইন,1,river/water,institution
+গঙ্গা,মামলা,1,river/water,institution
+গঙ্গা,পত্রিকা,1,river/water,text/sign
+গঙ্গা,নদী বাঁচাও,1,river/water,institution
+সুজন মিত্র,আনিস,1,human,human
+তুরাগ,সরকার,1,river/water,institution
+তুরাগ,নদী বাঁচাও,1,river/water,institution
+তুরাগ,আইন,1,river/water,institution
+তুরাগ,আদালত,1,river/water,institution
+তুরাগ,কোর্ট,1,river/water,institution
+তুরাগ,ঢাকা,1,river/water,place
+লেখক (writer-function),বাণী সরস্বতী,1,human,human
+মুসলমান,উদ্বাস্তু,1,human,human
+মুসলমান,রাজনৈতিক দল,1,human,institution
+মুসলমান,পাঠক (reader),1,human,human
+মুসলমান,গৌতম,1,human,human
+সুজন মিত্র,উপমা,1,human,text/sign
+সুজন মিত্র,যশোর,1,human,place
+সুজন মিত্র,জোয়ার,1,human,river/water
+সুজন মিত্র,নদীর জীবন্ত সত্তা,1,human,text/sign
+সুজন মিত্র,রবীন্দ্রনাথ,1,human,human
+সুজন মিত্র,ব্রীজ,1,human,technical/built
+জোয়ার,পাবাখালি,1,river/water,place
+সুজন মিত্র,সুজাতা,1,human,human
+মুসলমান,নৌকা,1,human,technical/built
+লেখক (writer-function),হাইকোর্ট,1,human,institution
+লেখক (writer-function),সুজাতা,1,human,human
+দেবব্রত,কলেজ,1,human,technical/built
+দেবব্রত,পাবাখালি,1,human,place
+দেবব্রত,নদীয়া,1,human,place
+দেবব্রত,রবীন্দ্রনাথ,1,human,human
+দেবব্রত,ভাঙন,1,human,river/water
+দেবব্রত,পঞ্চায়েত,1,human,institution
+দেবব্রত,স্কুল,1,human,technical/built
+দেবব্রত,লিলি,1,human,human
+দেবব্রত,এক ছিল ইছামতী,1,human,text/sign
+গঙ্গা,আদিবাসী,1,river/water,human
+দেবব্রত,পদ্মা,1,human,river/water
+দেবব্রত,নদীর জীবন্ত সত্তা,1,human,text/sign
+দেবব্রত,আদিবাসী,1,human,human
+দেবব্রত,ইছামতী ওয়াক,1,human,institution
+দেবব্রত,হাইকোর্ট,1,human,institution
+দেবব্রত,উদ্বাস্তু,1,human,human
+গঙ্গা,মরালী,1,river/water,river/water
+গঙ্গা,বন্যা,1,river/water,river/water
+গঙ্গা,নদীয়া,1,river/water,place
+গঙ্গা,লেখক (writer-function),1,river/water,human
+গঙ্গা,বাংলাদেশ,1,river/water,place
+গঙ্গা,পদ্মা,1,river/water,river/water
+দেবব্রত,মামলা,1,human,institution
+রাজনৈতিক দল,পাঠক (reader),1,institution,human
+রেলব্রীজ,বাঁওড়,1,technical/built,river/water
+রেলব্রীজ,বন্যা,1,technical/built,river/water
+রেলব্রীজ,সরকার,1,technical/built,institution
+রেলব্রীজ,শ্রীমা মহিলা সমিতি,1,technical/built,institution
+রেলব্রীজ,বাণী সরস্বতী,1,technical/built,human
+রেলব্রীজ,সুন্দরবন,1,technical/built,river/water
+রেলব্রীজ,যমুনা,1,technical/built,river/water
+রেলব্রীজ,পদ্মা,1,technical/built,river/water
+বাংলাদেশ,পত্রিকা,1,place,text/sign
+বাংলাদেশ,সুন্দরবন,1,place,river/water
+গৌতম,স্কুল,1,human,technical/built
+বাংলাদেশ,যমুনা,1,place,river/water
+বাংলাদেশ,মরালী,1,place,river/water
+বাংলাদেশ,নদীয়া,1,place,place
+বাংলাদেশ,দত্তফুলিয়া,1,place,place
+বাংলাদেশ,ইছামতী,1,place,river/water
+বাংলাদেশ,কোর্ট,1,place,institution
+বাংলাদেশ,সরকার,1,place,institution
+বাংলাদেশ,নদী বাঁচাও,1,place,institution
+বাংলাদেশ,ঢাকা,1,place,place
+বাংলাদেশ,নৌকা,1,place,technical/built
+কচুরিপানা,পাবাখালি,1,other living,place
+কচুরিপানা,জোয়ার,1,other living,river/water
+বাংলাদেশ,রেলব্রীজ,1,place,technical/built
+পদ্মা,মেধা,1,river/water,human
+পদ্মা,আইন,1,river/water,institution
+দত্তফুলিয়া,পাবাখালি,1,place,place
+দত্তফুলিয়া,জোয়ার,1,place,river/water
+দত্তফুলিয়া,সরকার,1,place,institution
+দত্তফুলিয়া,শ্রীমা মহিলা সমিতি,1,place,institution
+দত্তফুলিয়া,বাণী সরস্বতী,1,place,human
+দত্তফুলিয়া,যমুনা,1,place,river/water
+দত্তফুলিয়া,পদ্মা,1,place,river/water
+দত্তফুলিয়া,নদীয়া,1,place,place
+পঞ্চায়েত,যশোর,1,institution,place
+রাজনৈতিক দল,মেধা,1,institution,human
+মরালী,সরকার,1,river/water,institution
+মরালী,বাঁওড়,1,river/water,river/water
+মরালী,সুন্দরবন,1,river/water,river/water
+মরালী,মাছ,1,river/water,other living
+মরালী,পদ্মা,1,river/water,river/water
+মরালী,দত্তফুলিয়া,1,river/water,place
+মরালী,ব্রীজ,1,river/water,technical/built
+মরালী,যশোর,1,river/water,place
+মরালী,পঞ্চায়েত,1,river/water,institution
+রাজনৈতিক দল,নদী (generic),1,institution,river/water
+রাজনৈতিক দল,স্কুল,1,institution,technical/built
+রাজনৈতিক দল,সুজাতা,1,institution,human
+পঞ্চায়েত,যমুনা,1,institution,river/water
+মাজদিয়া,বাংলাদেশ,1,place,place
+মাজদিয়া,পদ্মা,1,place,river/water
+মাজদিয়া,নদীয়া,1,place,place
+আদিবাসী,স্কুল,1,human,technical/built
+আদিবাসী,মেধা,1,human,human
+আদিবাসী,বাংলাদেশ,1,human,place
+আদিবাসী,পাঠক (reader),1,human,human
+আদিবাসী,পদ্মা,1,human,river/water
+আদালত,সরকার,1,institution,institution
+আদালত,ইছামতী,1,institution,river/water
+আদালত,আদিবাসী,1,institution,human
+কচুরিপানা,যমুনা,1,other living,river/water
+গৌতম,সুনীল চন্দ্র দাস,1,human,human
+গৌতম,কচুরিপানা,1,human,other living
+গৌতম,পদ্মা,1,human,river/water
+গৌতম,সুন্দরবন,1,human,river/water
+গৌতম,ভাঙন,1,human,river/water
+গৌতম,বিল,1,human,river/water
+গৌতম,বাঁওড়,1,human,river/water
+গৌতম,সরকার,1,human,institution
+গৌতম,যমুনা,1,human,river/water
+গৌতম,মরালী,1,human,river/water
+গৌতম,পঞ্চায়েত,1,human,institution
+গৌতম,শ্যাওলা,1,human,other living
+আদালত,হাইকোর্ট,1,institution,institution
+কচুরিপানা,মরালী,1,other living,river/water
+কচুরিপানা,বাংলাদেশ,1,other living,place
+কচুরিপানা,পদ্মা,1,other living,river/water
+কচুরিপানা,নদীয়া,1,other living,place
+কচুরিপানা,নৌকা,1,other living,technical/built
+কচুরিপানা,ঢাকা,1,other living,place
+কচুরিপানা,ইছামতী ওয়াক,1,other living,institution
+কচুরিপানা,মেধা,1,other living,human
+বিল,সুনীল চন্দ্র দাস,1,river/water,human
+বিল,রেলব্রীজ,1,river/water,technical/built
+বিল,মেধা,1,river/water,human
+মাজদিয়া,মরালী,1,place,river/water
+বিল,নদীয়া,1,river/water,place
+বিল,ভাঙন,1,river/water,river/water
+বিল,যশোর,1,river/water,place
+বিল,ব্রীজ,1,river/water,technical/built
+বিল,ধান,1,river/water,other living
+বিল,ইছামতী,1,river/water,river/water
+মাজদিয়া,পাবাখালি,1,place,place
+মাজদিয়া,জোয়ার,1,place,river/water
+মাজদিয়া,সরকার,1,place,institution
+মাজদিয়া,শ্রীমা মহিলা সমিতি,1,place,institution
+মাজদিয়া,বাণী সরস্বতী,1,place,human
+মাজদিয়া,যমুনা,1,place,river/water
+বিল,মরালী,1,river/water,river/water

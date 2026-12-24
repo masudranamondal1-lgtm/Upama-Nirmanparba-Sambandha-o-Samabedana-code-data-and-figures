@@ -1,0 +1,3151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-16">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="2" title="dist" type="double" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="kind" type="string" />
+      <attribute id="1" title="mentions" type="long" />
+    </attributes>
+    <nodes>
+      <node id="সুজন মিত্র" label="সুজন মিত্র">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="37" />
+        </attvalues>
+      </node>
+      <node id="মুসলমান" label="মুসলমান">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="তুরাগ" label="তুরাগ">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="7" />
+        </attvalues>
+      </node>
+      <node id="গঙ্গা" label="গঙ্গা">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="8" />
+        </attvalues>
+      </node>
+      <node id="দেবব্রত" label="দেবব্রত">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="212" />
+        </attvalues>
+      </node>
+      <node id="লেখক (writer-function)" label="লেখক (writer-function)">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="13" />
+        </attvalues>
+      </node>
+      <node id="খাল" label="খাল">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="নদীর জীবন্ত সত্তা" label="নদীর জীবন্ত সত্তা">
+        <attvalues>
+          <attvalue for="0" value="text/sign" />
+          <attvalue for="1" value="15" />
+        </attvalues>
+      </node>
+      <node id="রবীন্দ্রনাথ" label="রবীন্দ্রনাথ">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="মামলা" label="মামলা">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="মহিলা সমিতি" label="মহিলা সমিতি">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="গৌতম" label="গৌতম">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="123" />
+        </attvalues>
+      </node>
+      <node id="আদালত" label="আদালত">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="23" />
+        </attvalues>
+      </node>
+      <node id="আদিবাসী" label="আদিবাসী">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="6" />
+        </attvalues>
+      </node>
+      <node id="মাজদিয়া" label="মাজদিয়া">
+        <attvalues>
+          <attvalue for="0" value="place" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="বিল" label="বিল">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="কচুরিপানা" label="কচুরিপানা">
+        <attvalues>
+          <attvalue for="0" value="other living" />
+          <attvalue for="1" value="11" />
+        </attvalues>
+      </node>
+      <node id="বাংলাদেশ" label="বাংলাদেশ">
+        <attvalues>
+          <attvalue for="0" value="place" />
+          <attvalue for="1" value="20" />
+        </attvalues>
+      </node>
+      <node id="রেলব্রীজ" label="রেলব্রীজ">
+        <attvalues>
+          <attvalue for="0" value="technical/built" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="রাজনৈতিক দল" label="রাজনৈতিক দল">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="9" />
+        </attvalues>
+      </node>
+      <node id="মরালী" label="মরালী">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="12" />
+        </attvalues>
+      </node>
+      <node id="পঞ্চায়েত" label="পঞ্চায়েত">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="দত্তফুলিয়া" label="দত্তফুলিয়া">
+        <attvalues>
+          <attvalue for="0" value="place" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="পদ্মা" label="পদ্মা">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="মাছ" label="মাছ">
+        <attvalues>
+          <attvalue for="0" value="other living" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="মিছিল" label="মিছিল">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="29" />
+        </attvalues>
+      </node>
+      <node id="পাঠক (reader)" label="পাঠক (reader)">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="23" />
+        </attvalues>
+      </node>
+      <node id="কলেজ" label="কলেজ">
+        <attvalues>
+          <attvalue for="0" value="technical/built" />
+          <attvalue for="1" value="8" />
+        </attvalues>
+      </node>
+      <node id="বাঁওড়" label="বাঁওড়">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="নদী (generic)" label="নদী (generic)">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="284" />
+        </attvalues>
+      </node>
+      <node id="শ্রীমা মহিলা সমিতি" label="শ্রীমা মহিলা সমিতি">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="উপমা" label="উপমা">
+        <attvalues>
+          <attvalue for="0" value="text/sign" />
+          <attvalue for="1" value="19" />
+        </attvalues>
+      </node>
+      <node id="লিলি" label="লিলি">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="6" />
+        </attvalues>
+      </node>
+      <node id="ভাঙন" label="ভাঙন">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="ঢাকা" label="ঢাকা">
+        <attvalues>
+          <attvalue for="0" value="place" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="ইছামতী ওয়াক" label="ইছামতী ওয়াক">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="এক ছিল ইছামতী" label="এক ছিল ইছামতী">
+        <attvalues>
+          <attvalue for="0" value="text/sign" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="নদীয়া" label="নদীয়া">
+        <attvalues>
+          <attvalue for="0" value="place" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="সরকার" label="সরকার">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="14" />
+        </attvalues>
+      </node>
+      <node id="স্কুল" label="স্কুল">
+        <attvalues>
+          <attvalue for="0" value="technical/built" />
+          <attvalue for="1" value="12" />
+        </attvalues>
+      </node>
+      <node id="ভালো মানুষের গল্প" label="ভালো মানুষের গল্প">
+        <attvalues>
+          <attvalue for="0" value="text/sign" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="পত্রিকা" label="পত্রিকা">
+        <attvalues>
+          <attvalue for="0" value="text/sign" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="খরা" label="খরা">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="সুন্দরবন" label="সুন্দরবন">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="ইছামতী" label="ইছামতী">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="32" />
+        </attvalues>
+      </node>
+      <node id="আনিস" label="আনিস">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="18" />
+        </attvalues>
+      </node>
+      <node id="মেধা" label="মেধা">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="225" />
+        </attvalues>
+      </node>
+      <node id="কোর্ট" label="কোর্ট">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="স্বপ্নবীজ" label="স্বপ্নবীজ">
+        <attvalues>
+          <attvalue for="0" value="text/sign" />
+          <attvalue for="1" value="9" />
+        </attvalues>
+      </node>
+      <node id="যমুনা" label="যমুনা">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="12" />
+        </attvalues>
+      </node>
+      <node id="বন্যা" label="বন্যা">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="7" />
+        </attvalues>
+      </node>
+      <node id="হাইকোর্ট" label="হাইকোর্ট">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="8" />
+        </attvalues>
+      </node>
+      <node id="সুনীল চন্দ্র দাস" label="সুনীল চন্দ্র দাস">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="9" />
+        </attvalues>
+      </node>
+      <node id="ধান" label="ধান">
+        <attvalues>
+          <attvalue for="0" value="other living" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="উদ্বাস্তু" label="উদ্বাস্তু">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="নদী বাঁচাও" label="নদী বাঁচাও">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="নৌকা" label="নৌকা">
+        <attvalues>
+          <attvalue for="0" value="technical/built" />
+          <attvalue for="1" value="7" />
+        </attvalues>
+      </node>
+      <node id="সূর্য" label="সূর্য">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="6" />
+        </attvalues>
+      </node>
+      <node id="সুজাতা" label="সুজাতা">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="86" />
+        </attvalues>
+      </node>
+      <node id="শ্যাওলা" label="শ্যাওলা">
+        <attvalues>
+          <attvalue for="0" value="other living" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="বাণী সরস্বতী" label="বাণী সরস্বতী">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="যশোর" label="যশোর">
+        <attvalues>
+          <attvalue for="0" value="place" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="জোয়ার" label="জোয়ার">
+        <attvalues>
+          <attvalue for="0" value="river/water" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="আইন" label="আইন">
+        <attvalues>
+          <attvalue for="0" value="institution" />
+          <attvalue for="1" value="10" />
+        </attvalues>
+      </node>
+      <node id="সুনীলদা" label="সুনীলদা">
+        <attvalues>
+          <attvalue for="0" value="human" />
+          <attvalue for="1" value="18" />
+        </attvalues>
+      </node>
+      <node id="ব্রীজ" label="ব্রীজ">
+        <attvalues>
+          <attvalue for="0" value="technical/built" />
+          <attvalue for="1" value="10" />
+        </attvalues>
+      </node>
+      <node id="পাবাখালি" label="পাবাখালি">
+        <attvalues>
+          <attvalue for="0" value="place" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="সুজন মিত্র" target="মেধা" id="0" weight="10">
+        <attvalues>
+          <attvalue for="2" value="0.1" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="আনিস" id="1" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="গৌতম" id="2" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="মিছিল" id="3" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="দেবব্রত" id="4" weight="8">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="নদী (generic)" id="5" weight="7">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="ব্রীজ" id="6" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="রবীন্দ্রনাথ" id="7" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="নদীর জীবন্ত সত্তা" id="8" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="সুজাতা" id="9" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="জোয়ার" id="10" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="ইছামতী" id="11" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="পাঠক (reader)" id="12" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="লেখক (writer-function)" id="13" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="যশোর" id="14" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুজন মিত্র" target="উপমা" id="15" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মুসলমান" target="আনিস" id="16" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="মুসলমান" target="মেধা" id="17" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="মুসলমান" target="গৌতম" id="18" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মুসলমান" target="পাঠক (reader)" id="19" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মুসলমান" target="রাজনৈতিক দল" id="20" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মুসলমান" target="উদ্বাস্তু" id="21" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মুসলমান" target="নৌকা" id="22" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="নদী (generic)" id="23" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="নদীর জীবন্ত সত্তা" id="24" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="বাংলাদেশ" id="25" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="হাইকোর্ট" id="26" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="ঢাকা" id="27" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="কোর্ট" id="28" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="আদালত" id="29" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="আইন" id="30" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="নদী বাঁচাও" id="31" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="তুরাগ" target="সরকার" id="32" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="উপমা" id="33" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="দেবব্রত" id="34" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="নদী (generic)" id="35" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="নদী বাঁচাও" id="36" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="পত্রিকা" id="37" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="পাঠক (reader)" id="38" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="মেধা" id="39" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="আদালত" id="40" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="মামলা" id="41" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="যমুনা" id="42" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="নদীর জীবন্ত সত্তা" id="43" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="আইন" id="44" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="আদিবাসী" id="45" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="পদ্মা" id="46" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="বাংলাদেশ" id="47" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="লেখক (writer-function)" id="48" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="নদীয়া" id="49" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="বন্যা" id="50" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গঙ্গা" target="মরালী" id="51" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="গৌতম" id="52" weight="24">
+        <attvalues>
+          <attvalue for="2" value="0.041666666666666664" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="সুজাতা" id="53" weight="8">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="মেধা" id="54" weight="90">
+        <attvalues>
+          <attvalue for="2" value="0.011111111111111112" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="ব্রীজ" id="55" weight="7">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="নদী (generic)" id="56" weight="88">
+        <attvalues>
+          <attvalue for="2" value="0.011363636363636364" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="মিছিল" id="57" weight="11">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="সুনীলদা" id="58" weight="10">
+        <attvalues>
+          <attvalue for="2" value="0.1" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="উদ্বাস্তু" id="59" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="উপমা" id="60" weight="7">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="পাঠক (reader)" id="61" weight="7">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="নদী বাঁচাও" id="62" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="পত্রিকা" id="63" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="কচুরিপানা" id="64" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="শ্যাওলা" id="65" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="লেখক (writer-function)" id="66" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="হাইকোর্ট" id="67" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="ইছামতী" id="68" weight="12">
+        <attvalues>
+          <attvalue for="2" value="0.08333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="ইছামতী ওয়াক" id="69" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="সরকার" id="70" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="সূর্য" id="71" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="আইন" id="72" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="আদিবাসী" id="73" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="নদীর জীবন্ত সত্তা" id="74" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="পদ্মা" id="75" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="বাংলাদেশ" id="76" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="আদালত" id="77" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="কোর্ট" id="78" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="মামলা" id="79" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="নৌকা" id="80" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="ধান" id="81" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="এক ছিল ইছামতী" id="82" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="লিলি" id="83" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="স্কুল" id="84" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="পঞ্চায়েত" id="85" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="মরালী" id="86" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="যমুনা" id="87" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="যশোর" id="88" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="খাল" id="89" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="বাঁওড়" id="90" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="বিল" id="91" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="বন্যা" id="92" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="ভাঙন" id="93" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="রবীন্দ্রনাথ" id="94" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="সুনীল চন্দ্র দাস" id="95" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="নদীয়া" id="96" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="রেলব্রীজ" id="97" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="পাবাখালি" id="98" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দেবব্রত" target="কলেজ" id="99" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="নদী (generic)" id="100" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="সুজাতা" id="101" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="হাইকোর্ট" id="102" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="ইছামতী" id="103" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="এক ছিল ইছামতী" id="104" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="বাণী সরস্বতী" id="105" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="আইন" id="106" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="আদিবাসী" id="107" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="নদীর জীবন্ত সত্তা" id="108" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="পদ্মা" id="109" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="পাঠক (reader)" id="110" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="বাংলাদেশ" id="111" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="মেধা" id="112" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="লেখক (writer-function)" target="সুনীল চন্দ্র দাস" id="113" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="নদী (generic)" id="114" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="নৌকা" id="115" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="বাংলাদেশ" id="116" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="ইছামতী" id="117" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="ধান" id="118" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="বাঁওড়" id="119" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="বিল" id="120" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="ব্রীজ" id="121" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="যশোর" id="122" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="গৌতম" id="123" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="বন্যা" id="124" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="ভাঙন" id="125" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="কচুরিপানা" id="126" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="দত্তফুলিয়া" id="127" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="নদীয়া" id="128" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="পদ্মা" id="129" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="মরালী" id="130" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="মাছ" id="131" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="মাজদিয়া" id="132" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="যমুনা" id="133" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="রেলব্রীজ" id="134" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="সুন্দরবন" id="135" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খাল" target="আদালত" id="136" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="নদী (generic)" id="137" weight="11">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="সুজাতা" id="138" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="বাংলাদেশ" id="139" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="হাইকোর্ট" id="140" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="আদালত" id="141" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="যমুনা" id="142" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="আইন" id="143" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="নদী বাঁচাও" id="144" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="সরকার" id="145" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="আদিবাসী" id="146" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="পদ্মা" id="147" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="পাঠক (reader)" id="148" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীর জীবন্ত সত্তা" target="মেধা" id="149" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রবীন্দ্রনাথ" target="নদী (generic)" id="150" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="রবীন্দ্রনাথ" target="ভালো মানুষের গল্প" id="151" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রবীন্দ্রনাথ" target="মিছিল" id="152" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রবীন্দ্রনাথ" target="গৌতম" id="153" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মামলা" target="আদালত" id="154" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মামলা" target="যমুনা" id="155" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মামলা" target="আইন" id="156" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মামলা" target="কোর্ট" id="157" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="শ্রীমা মহিলা সমিতি" id="158" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="ইছামতী" id="159" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="ইছামতী ওয়াক" id="160" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="কচুরিপানা" id="161" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="বন্যা" id="162" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="বাণী সরস্বতী" id="163" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="সরকার" id="164" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="নদী (generic)" id="165" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="পাঠক (reader)" id="166" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="দত্তফুলিয়া" id="167" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="মাছ" id="168" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="মাজদিয়া" id="169" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মহিলা সমিতি" target="রেলব্রীজ" id="170" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="কলেজ" id="171" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="সুজাতা" id="172" weight="41">
+        <attvalues>
+          <attvalue for="2" value="0.024390243902439025" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="পত্রিকা" id="173" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="মেধা" id="174" weight="22">
+        <attvalues>
+          <attvalue for="2" value="0.045454545454545456" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="স্বপ্নবীজ" id="175" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="নদী (generic)" id="176" weight="32">
+        <attvalues>
+          <attvalue for="2" value="0.03125" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="আনিস" id="177" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="পাঠক (reader)" id="178" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="রাজনৈতিক দল" id="179" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="মিছিল" id="180" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="ইছামতী" id="181" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="ইছামতী ওয়াক" id="182" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="এক ছিল ইছামতী" id="183" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="লিলি" id="184" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="সূর্য" id="185" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="স্কুল" id="186" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="শ্যাওলা" id="187" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="পঞ্চায়েত" id="188" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="মরালী" id="189" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="যমুনা" id="190" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="যশোর" id="191" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="সরকার" id="192" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="বন্যা" id="193" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="বাঁওড়" id="194" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="বিল" id="195" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="ভাঙন" id="196" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="সুন্দরবন" id="197" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="পদ্মা" id="198" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="কচুরিপানা" id="199" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="গৌতম" target="সুনীল চন্দ্র দাস" id="200" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদালত" target="আইন" id="201" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="আদালত" target="যমুনা" id="202" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="আদালত" target="নদী (generic)" id="203" weight="18">
+        <attvalues>
+          <attvalue for="2" value="0.05555555555555555" />
+        </attvalues>
+      </edge>
+      <edge source="আদালত" target="বাংলাদেশ" id="204" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="আদালত" target="হাইকোর্ট" id="205" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদালত" target="আদিবাসী" id="206" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদালত" target="ইছামতী" id="207" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদালত" target="সরকার" id="208" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদিবাসী" target="নদী (generic)" id="209" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="আদিবাসী" target="আইন" id="210" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="আদিবাসী" target="পদ্মা" id="211" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদিবাসী" target="পাঠক (reader)" id="212" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদিবাসী" target="বাংলাদেশ" id="213" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদিবাসী" target="মেধা" id="214" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="আদিবাসী" target="স্কুল" id="215" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="ইছামতী" id="216" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="কচুরিপানা" id="217" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="দত্তফুলিয়া" id="218" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="নদী (generic)" id="219" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="নদীয়া" id="220" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="পদ্মা" id="221" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="বাংলাদেশ" id="222" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="মরালী" id="223" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="মাছ" id="224" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="যমুনা" id="225" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="রেলব্রীজ" id="226" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="সুন্দরবন" id="227" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="বাণী সরস্বতী" id="228" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="শ্রীমা মহিলা সমিতি" id="229" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="সরকার" id="230" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="জোয়ার" id="231" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাজদিয়া" target="পাবাখালি" id="232" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="ইছামতী" id="233" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="ধান" id="234" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="নদী (generic)" id="235" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="বাঁওড়" id="236" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="ব্রীজ" id="237" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="যশোর" id="238" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="বন্যা" id="239" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="ভাঙন" id="240" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="নদীয়া" id="241" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="মরালী" id="242" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="মেধা" id="243" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="রেলব্রীজ" id="244" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বিল" target="সুনীল চন্দ্র দাস" id="245" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="নদী (generic)" id="246" weight="10">
+        <attvalues>
+          <attvalue for="2" value="0.1" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="নদী বাঁচাও" id="247" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="মেধা" id="248" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="শ্যাওলা" id="249" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="সুজাতা" id="250" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="ইছামতী" id="251" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="ইছামতী ওয়াক" id="252" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="বন্যা" id="253" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="বাণী সরস্বতী" id="254" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="শ্রীমা মহিলা সমিতি" id="255" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="সরকার" id="256" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="ঢাকা" id="257" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="নৌকা" id="258" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="মাছ" id="259" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="দত্তফুলিয়া" id="260" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="নদীয়া" id="261" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="পদ্মা" id="262" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="বাংলাদেশ" id="263" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="মরালী" id="264" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="যমুনা" id="265" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="রেলব্রীজ" id="266" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="সুন্দরবন" id="267" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="জোয়ার" id="268" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কচুরিপানা" target="পাবাখালি" id="269" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="নদী (generic)" id="270" weight="17">
+        <attvalues>
+          <attvalue for="2" value="0.058823529411764705" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="নৌকা" id="271" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="হাইকোর্ট" id="272" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="ঢাকা" id="273" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="পাঠক (reader)" id="274" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="আইন" id="275" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="মাছ" id="276" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="নদী বাঁচাও" id="277" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="সরকার" id="278" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="পদ্মা" id="279" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="মেধা" id="280" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="কোর্ট" id="281" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="ইছামতী" id="282" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="দত্তফুলিয়া" id="283" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="নদীয়া" id="284" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="মরালী" id="285" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="যমুনা" id="286" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="রেলব্রীজ" id="287" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="সুন্দরবন" id="288" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাংলাদেশ" target="পত্রিকা" id="289" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="ইছামতী" id="290" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="দত্তফুলিয়া" id="291" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="নদী (generic)" id="292" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="নদীয়া" id="293" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="পদ্মা" id="294" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="মরালী" id="295" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="মাছ" id="296" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="যমুনা" id="297" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="সুন্দরবন" id="298" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="বাণী সরস্বতী" id="299" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="শ্রীমা মহিলা সমিতি" id="300" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="সরকার" id="301" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="মেধা" id="302" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="বন্যা" id="303" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="বাঁওড়" id="304" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রেলব্রীজ" target="সুনীল চন্দ্র দাস" id="305" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="রাজনৈতিক দল" target="আনিস" id="306" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="রাজনৈতিক দল" target="পাঠক (reader)" id="307" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রাজনৈতিক দল" target="মেধা" id="308" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রাজনৈতিক দল" target="সুজাতা" id="309" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রাজনৈতিক দল" target="স্কুল" id="310" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="রাজনৈতিক দল" target="নদী (generic)" id="311" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="নদী (generic)" id="312" weight="11">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="পঞ্চায়েত" id="313" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="যমুনা" id="314" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="যশোর" id="315" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="ব্রীজ" id="316" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="ইছামতী" id="317" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="দত্তফুলিয়া" id="318" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="নদীয়া" id="319" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="পদ্মা" id="320" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="মাছ" id="321" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="সুন্দরবন" id="322" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="বন্যা" id="323" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="বাঁওড়" id="324" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="মেধা" id="325" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="সুনীল চন্দ্র দাস" id="326" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="মরালী" target="সরকার" id="327" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পঞ্চায়েত" target="নদী (generic)" id="328" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="পঞ্চায়েত" target="যমুনা" id="329" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পঞ্চায়েত" target="যশোর" id="330" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="ইছামতী" id="331" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="নদী (generic)" id="332" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="নদীয়া" id="333" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="পদ্মা" id="334" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="মাছ" id="335" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="যমুনা" id="336" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="সুন্দরবন" id="337" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="বাণী সরস্বতী" id="338" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="শ্রীমা মহিলা সমিতি" id="339" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="সরকার" id="340" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="জোয়ার" id="341" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="দত্তফুলিয়া" target="পাবাখালি" id="342" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="আইন" id="343" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="নদী (generic)" id="344" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="পাঠক (reader)" id="345" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="মেধা" id="346" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="ইছামতী" id="347" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="নদীয়া" id="348" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="মাছ" id="349" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="যমুনা" id="350" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পদ্মা" target="সুন্দরবন" id="351" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="আইন" id="352" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="নদী (generic)" id="353" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="হাইকোর্ট" id="354" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="ধান" id="355" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="ভাঙন" id="356" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="ঢাকা" id="357" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="নদী বাঁচাও" id="358" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="নৌকা" id="359" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="সুজাতা" id="360" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="ইছামতী" id="361" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="নদীয়া" id="362" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="যমুনা" id="363" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="সুন্দরবন" id="364" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="বাণী সরস্বতী" id="365" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="শ্রীমা মহিলা সমিতি" id="366" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মাছ" target="সরকার" id="367" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="নদী (generic)" id="368" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="ভালো মানুষের গল্প" id="369" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="আনিস" id="370" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="ব্রীজ" id="371" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="মেধা" id="372" weight="9">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="উদ্বাস্তু" id="373" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="সুনীলদা" id="374" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="ইছামতী" id="375" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="এক ছিল ইছামতী" id="376" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="নদী বাঁচাও" id="377" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="লিলি" id="378" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মিছিল" target="সূর্য" id="379" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="নদী (generic)" id="380" weight="13">
+        <attvalues>
+          <attvalue for="2" value="0.07692307692307693" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="ভালো মানুষের গল্প" id="381" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="মেধা" id="382" weight="11">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="আনিস" id="383" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="উপমা" id="384" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="নদী বাঁচাও" id="385" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="পত্রিকা" id="386" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="হাইকোর্ট" id="387" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="আইন" id="388" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="ইছামতী" id="389" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="শ্রীমা মহিলা সমিতি" id="390" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পাঠক (reader)" target="এক ছিল ইছামতী" id="391" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কলেজ" target="মেধা" id="392" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="কলেজ" target="স্কুল" id="393" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="কলেজ" target="সুজাতা" id="394" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="ইছামতী" id="395" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="ধান" id="396" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="নদী (generic)" id="397" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="ব্রীজ" id="398" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="যশোর" id="399" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="বন্যা" id="400" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="ভাঙন" id="401" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="নদীয়া" id="402" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="মেধা" id="403" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বাঁওড়" target="সুনীল চন্দ্র দাস" id="404" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="সুজাতা" id="405" weight="18">
+        <attvalues>
+          <attvalue for="2" value="0.05555555555555555" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="নৌকা" id="406" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="ভালো মানুষের গল্প" id="407" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="মেধা" id="408" weight="68">
+        <attvalues>
+          <attvalue for="2" value="0.014705882352941176" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="ব্রীজ" id="409" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="সুনীলদা" id="410" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="উপমা" id="411" weight="17">
+        <attvalues>
+          <attvalue for="2" value="0.058823529411764705" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="নদী বাঁচাও" id="412" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="পত্রিকা" id="413" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="শ্যাওলা" id="414" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="যমুনা" id="415" weight="9">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="হাইকোর্ট" id="416" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="ঢাকা" id="417" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="কোর্ট" id="418" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="জোয়ার" id="419" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="আইন" id="420" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="ইছামতী" id="421" weight="17">
+        <attvalues>
+          <attvalue for="2" value="0.058823529411764705" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="ইছামতী ওয়াক" id="422" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="সরকার" id="423" weight="7">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="ধান" id="424" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="ভাঙন" id="425" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="লিলি" id="426" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="এক ছিল ইছামতী" id="427" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="সূর্য" id="428" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="স্কুল" id="429" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="শ্রীমা মহিলা সমিতি" id="430" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="যশোর" id="431" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="বন্যা" id="432" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="সুন্দরবন" id="433" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="নদীয়া" id="434" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="বাণী সরস্বতী" id="435" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="সুনীল চন্দ্র দাস" id="436" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="আনিস" id="437" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী (generic)" target="পাবাখালি" id="438" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="শ্রীমা মহিলা সমিতি" target="ইছামতী" id="439" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="শ্রীমা মহিলা সমিতি" target="ইছামতী ওয়াক" id="440" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="শ্রীমা মহিলা সমিতি" target="বন্যা" id="441" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="শ্রীমা মহিলা সমিতি" target="বাণী সরস্বতী" id="442" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="শ্রীমা মহিলা সমিতি" target="সরকার" id="443" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="উপমা" target="মেধা" id="444" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="উপমা" target="নদী বাঁচাও" id="445" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="উপমা" target="পত্রিকা" id="446" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="উপমা" target="সুজাতা" id="447" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="উপমা" target="ইছামতী" id="448" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="উপমা" target="যমুনা" id="449" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লিলি" target="মেধা" id="450" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লিলি" target="সুজাতা" id="451" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লিলি" target="সূর্য" id="452" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="লিলি" target="স্কুল" id="453" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লিলি" target="ইছামতী" id="454" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লিলি" target="এক ছিল ইছামতী" id="455" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="লিলি" target="নদী বাঁচাও" id="456" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ভাঙন" target="ধান" id="457" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ভাঙন" target="মেধা" id="458" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ভাঙন" target="বন্যা" id="459" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ঢাকা" target="নদী বাঁচাও" id="460" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ঢাকা" target="নৌকা" id="461" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ঢাকা" target="সুজাতা" id="462" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী ওয়াক" target="ইছামতী" id="463" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী ওয়াক" target="মেধা" id="464" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী ওয়াক" target="বন্যা" id="465" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী ওয়াক" target="বাণী সরস্বতী" id="466" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী ওয়াক" target="সরকার" id="467" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="এক ছিল ইছামতী" target="ইছামতী" id="468" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="এক ছিল ইছামতী" target="বাণী সরস্বতী" id="469" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="এক ছিল ইছামতী" target="মেধা" id="470" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="এক ছিল ইছামতী" target="নদী বাঁচাও" id="471" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="এক ছিল ইছামতী" target="সূর্য" id="472" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীয়া" target="ইছামতী" id="473" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীয়া" target="যমুনা" id="474" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="নদীয়া" target="সুন্দরবন" id="475" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীয়া" target="বন্যা" id="476" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="নদীয়া" target="মেধা" id="477" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদীয়া" target="সুনীল চন্দ্র দাস" id="478" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সরকার" target="মেধা" id="479" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সরকার" target="আইন" id="480" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সরকার" target="নদী বাঁচাও" id="481" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সরকার" target="ইছামতী" id="482" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="সরকার" target="বন্যা" id="483" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সরকার" target="বাণী সরস্বতী" id="484" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="সরকার" target="সুনীল চন্দ্র দাস" id="485" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সরকার" target="যমুনা" id="486" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="স্কুল" target="মেধা" id="487" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="স্কুল" target="সুজাতা" id="488" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="স্কুল" target="সূর্য" id="489" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ভালো মানুষের গল্প" target="মেধা" id="490" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পত্রিকা" target="মেধা" id="491" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="পত্রিকা" target="সুজাতা" id="492" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পত্রিকা" target="স্বপ্নবীজ" id="493" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="পত্রিকা" target="নদী বাঁচাও" id="494" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="খরা" target="মেধা" id="495" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="সুন্দরবন" target="ইছামতী" id="496" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুন্দরবন" target="যমুনা" id="497" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুন্দরবন" target="জোয়ার" id="498" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="সুন্দরবন" target="পাবাখালি" id="499" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="মেধা" id="500" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="বাণী সরস্বতী" id="501" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="নদী বাঁচাও" id="502" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="সূর্য" id="503" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="বন্যা" id="504" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="ধান" id="505" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="ব্রীজ" id="506" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="যশোর" id="507" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ইছামতী" target="যমুনা" id="508" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="আনিস" target="মেধা" id="509" weight="8">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="সুজাতা" id="510" weight="10">
+        <attvalues>
+          <attvalue for="2" value="0.1" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="স্বপ্নবীজ" id="511" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="ব্রীজ" id="512" weight="4">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="সুনীলদা" id="513" weight="6">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="নদী বাঁচাও" id="514" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="শ্যাওলা" id="515" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="আইন" id="516" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="সূর্য" id="517" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="সুনীল চন্দ্র দাস" id="518" weight="3">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="বন্যা" id="519" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="নৌকা" id="520" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="পাবাখালি" id="521" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="উদ্বাস্তু" id="522" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="মেধা" target="যমুনা" id="523" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কোর্ট" target="হাইকোর্ট" id="524" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="কোর্ট" target="আইন" id="525" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="স্বপ্নবীজ" target="সুজাতা" id="526" weight="5">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="যমুনা" target="যশোর" id="527" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="যমুনা" target="বন্যা" id="528" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বন্যা" target="বাণী সরস্বতী" id="529" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বন্যা" target="সুনীল চন্দ্র দাস" id="530" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="বন্যা" target="পাবাখালি" id="531" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="হাইকোর্ট" target="আইন" id="532" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ধান" target="ব্রীজ" id="533" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="ধান" target="যশোর" id="534" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="উদ্বাস্তু" target="সুনীলদা" id="535" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="উদ্বাস্তু" target="নৌকা" id="536" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী বাঁচাও" target="শ্যাওলা" id="537" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী বাঁচাও" target="আইন" id="538" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী বাঁচাও" target="সূর্য" id="539" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী বাঁচাও" target="নৌকা" id="540" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নদী বাঁচাও" target="সুজাতা" id="541" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="নৌকা" target="সুজাতা" id="542" weight="2">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="সূর্য" target="সুজাতা" id="543" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="যশোর" target="ব্রীজ" id="544" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="জোয়ার" target="পাবাখালি" id="545" weight="1">
+        <attvalues>
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
