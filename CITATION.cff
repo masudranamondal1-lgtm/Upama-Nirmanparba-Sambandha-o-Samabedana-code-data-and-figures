@@ -1,10 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Upama Nirmanparba: Sambandha o Samabedana — code, data and figures"
+abstract: "Python code, result tables, network files and figures for a computational reading of Suranjan Pramanik's novel Upama Nirmanparba. The novel's text is not included because it is under copyright."
 authors:
   - family-names: Mondal
     given-names: Masud Rana
     alias: Masud Shaon
     orcid: "https://orcid.org/0009-0007-9173-0402"
-date-released: 2026-12-20
+keywords:
+  - digital humanities
+  - Bengali novel
+  - distant reading
+  - network analysis
+version: "1.0.0"
+date-released: 2026-12-24
 license: MIT
