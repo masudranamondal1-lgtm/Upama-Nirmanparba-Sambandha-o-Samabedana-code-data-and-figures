@@ -58,6 +58,19 @@ python run_all.py
 
 মাসুদ রানা মণ্ডল (মাসুদ শাওন), ORCID [0009-0007-9173-0402](https://orcid.org/0009-0007-9173-0402)
 
+For Citation: 
+DOI
+https://doi.org/10.5281/zenodo.25592532
+
+MLA
+Mondal, M. R. Upama Nirmanparba: Sambandha O Samabedana — Code, Data and Figures. Version v1.0.0, Zenodo, 24 Dec. 2026, https://doi.org/10.5281/zenodo.25592532.
+
+APA
+Mondal, M. R. (2026). Upama Nirmanparba: Sambandha o Samabedana — code, data and figures (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25592532
+
+Harverd
+Mondal, M.R. (2026) “Upama Nirmanparba: Sambandha o Samabedana — code, data and figures”. Zenodo. Available at: https://doi.org/10.5281/zenodo.25592532.
+
 কোড: MIT লাইসেন্স। ডেটা ও চিত্র: CC BY 4.0। বিস্তারিত `LICENSE` ফাইলে।
 
 উদ্ধৃতি: প্রবন্ধটি ছাপা হলে পত্রিকার নাম ও সংখ্যা এখানে যোগ হবে।
